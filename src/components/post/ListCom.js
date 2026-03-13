@@ -33,7 +33,7 @@ const ListCom = ({onLiked, onInfo, data}) => {
           <ListTitle>게 시 글 목 록</ListTitle>
           <DivWrap>
             <DivContent>
-                <Div fontWeight="bold">번호</Div>
+                <Div fontWeight="bold" width="5%">번호</Div>
                 <Div fontWeight="bold" width="40%">제목</Div> 
                 <Div fontWeight="bold" width="15%">작성자</Div>
                 <Div fontWeight="bold" width="10%">조회수</Div>  
@@ -43,7 +43,7 @@ const ListCom = ({onLiked, onInfo, data}) => {
             </DivContent>
             {data && data.map(d => (
                 <DivContent key={d.id}>
-                    <Div>{d.id}</Div>
+                    <Div width="5%">{d.id}</Div>
                     <Div width="40%" onClick={()=>onInfo(d.id)}>{d.title}</Div>
                     <Div width="15%">{d.username}</Div>
                     <Div width="10%">{d.count}</Div>
